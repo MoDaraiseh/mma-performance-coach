@@ -61,7 +61,7 @@ Copy `.env.example` to `.env` in the repository root if configuration is needed.
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `DATABASE_URL` | `sqlite:///./mma.db` | Relative SQLite paths resolve against `backend/` regardless of the launch directory, so the default is always `backend/mma.db`. PostgreSQL runtime was verified on the isolated staging candidate (Phases 21-24); production PostgreSQL remains unverified. |
+| `DATABASE_URL` | `sqlite:///./mma.db` | Relative SQLite paths resolve against `backend/` regardless of the launch directory, so the default is always `backend/mma.db`. PostgreSQL (runtime, migrations, backup and restore) was verified on an isolated synthetic staging setup, not yet in production; see [known limitations](docs/KNOWN_LIMITATIONS.md). |
 | `OPENAI_API_KEY` | empty | Optional, server-only. All calculations and local coaching work without it. |
 | `OPENAI_MODEL` | `gpt-4o-mini` | Configurable Responses API model with structured output support. |
 | `COOKIE_SECURE` | `false` | Set `true` behind HTTPS for deployment. |
